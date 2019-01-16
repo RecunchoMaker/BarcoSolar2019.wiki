@@ -1,0 +1,1 @@
+[Video sobre la competición](https://www.youtube.com/watch?v=ReZbM9lhdH4)
