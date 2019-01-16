@@ -1,3 +1,3 @@
-[Video sobre la competición](https://www.youtube.com/watch?v=ReZbM9lhdH4)
+Interesantísimo [vídeo sobre construcción naval](https://www.youtube.com/watch?v=ReZbM9lhdH4) que puede ayudar a plantear el problema del diseño del barco para esta competición. Íñigo Echenique es Arquitecto Naval, Ingeniero Marítimo, y ha diseñado  embarcaciones de todo tipo: yates, veleros, patrulleras, barcos autónomos...
 
-[Documento sobre construcción naval](https://github.com/RecunchoMaker/BarcoSolar2019/blob/master/Recursos/I.Echenique_INGENIERIA_NAVAL_Y_NATURALEZA.pdf)
+El vídeo anterior hace referencia a este [documento sobre ingeniería naval y naturaleza](https://github.com/RecunchoMaker/BarcoSolar2019/blob/master/Recursos/I.Echenique_INGENIERIA_NAVAL_Y_NATURALEZA.pdf), de donde se puede sacar información de perfiles eficientes.
