@@ -17,11 +17,18 @@ La idea es obtener una tensión constante con la que se pueda contar en todo mom
 El barco tendrá uno o dos motores, dependiendo de las características del casco (monocasco o catamarán).
 Los motores deberían consumir prácticamente toda la potencia que dé el panel. Por lo tanto, sus características deben ser 15v 5A (si es un único motor) o 15v 2.8A (si son dos motores).
 
-Los motores preferidos son los bushless debido a:
+### Motores bushless
+Son los motores preferidos. Presentan las siguientes ventajas:
 * son los de más rendimiento
-* al no tener escobillas, se pueden sumergir. Tienen la limitación de que los drivers (ESC) suelen ser unidireccionales, por lo que la maniobrabilidad del barco estará limitada.
+* al no tener escobillas, se pueden sumergir. 
+
+Como inconvenientes se puede señalar:
+* Tienen la limitación de que los drivers (ESC) suelen ser unidireccionales, por lo que la maniobrabilidad del barco estará limitada.
+* Normalmente los motores son de tensiones bajas y corrientes muy altas. Será complicado encontrar unos que se adapten a los requisitos eléctricos
+* Normalmente giran muy rápido. En el agua, una velocidad excesiva de la hélice puede ocasionar [_cavitación_](https://es.wikipedia.org/wiki/Cavitaci%C3%B3n)  
 
 La opción de motores DC es más barata, pero presenta otras dificultades: 
+* tienen menos rendimiento
 * no se pueden sumergir, lo que complica el diseño. Puede haber dos soluciones:
   * hacer un compartimento estanco para el motor, con retén en el eje de la hélice. En este caso puede entrar algo de agua, y hay que prever la forma de sacarla
   * colocar el motor en una posición elevada, por encima del nivel del agua. Esto se suele hacer con un ele de hélice bastante largo situado en diagonal, lo que reduce la eficiencia de la hélice al no empujar exactamente en el sentido del movimiento. Se puede mejorar poniendo un eje dividido en dos secciones unidas por un cardan, con la parte final horizontal.
