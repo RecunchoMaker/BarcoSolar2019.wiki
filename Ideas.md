@@ -25,9 +25,15 @@ Son los motores preferidos. Presentan las siguientes ventajas:
 Como inconvenientes se puede señalar:
 * Tienen la limitación de que los drivers (ESC) suelen ser unidireccionales, por lo que la maniobrabilidad del barco estará limitada.
 * Normalmente los motores son de tensiones bajas y corrientes muy altas. Será complicado encontrar unos que se adapten a los requisitos eléctricos
-* Normalmente giran muy rápido. En el agua, una velocidad excesiva de la hélice puede ocasionar [_cavitación_](https://es.wikipedia.org/wiki/Cavitaci%C3%B3n)  
+* Normalmente giran muy rápido. En el agua, una velocidad excesiva de la hélice puede ocasionar [_cavitación_](https://es.wikipedia.org/wiki/Cavitaci%C3%B3n), lo que reducirá el rendimiento y degradará la hélice. 
 
-La opción de motores DC es más barata, pero presenta otras dificultades: 
+### Motores DC
+La opción de motores DC presenta la siguientes ventajas:
+* son más baratos y accesibles (reutilizar motores antiguos)
+* los drivers son más sencillos y baratos, y pueden ser bidireccionales
+* son más lentos, pero suelen tener más par a bajas revoluciones
+
+Las desventajas son: 
 * tienen menos rendimiento
 * no se pueden sumergir, lo que complica el diseño. Puede haber dos soluciones:
   * hacer un compartimento estanco para el motor, con retén en el eje de la hélice. En este caso puede entrar algo de agua, y hay que prever la forma de sacarla
