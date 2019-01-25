@@ -1,4 +1,4 @@
-# RESTRICCIONES
+# Restricciones
 Toda la enegía (excepto un pack de 4 pilas para la parte de control) debe salir del panel solar. Sus características teóricas (habrá que estudia las reales) son las siguientes:
 Potencia: 100W
 Medidas: 1060 x 540 x 3 mm
