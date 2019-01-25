@@ -1,5 +1,5 @@
 # Restricciones
-Toda la enegía (excepto un pack de 4 pilas para la parte de control) debe salir del panel solar. Sus características teóricas (habrá que estudia las reales) son las siguientes:
+Toda la enegía (excepto un pack de 4 pilas para la parte de control) debe salir del **panel solar**. Sus características teóricas (habrá que estudia las reales) son las siguientes:
 * Potencia: 100W
 * Medidas: 1060 x 540 x 3 mm
 * Características típicas (en condiciones de test: 1000 Wtts/m^2; 25ºC):
@@ -7,4 +7,21 @@ Toda la enegía (excepto un pack de 4 pilas para la parte de control) debe salir
 	* corriente de cortocircuito: 6.3A
 	* Tensión a máxima potencia: 17.5V
 	* Corriente a máxima potencia: 5.7A
-	
+
+# Diseño
+
+## Electrónica
+La idea es obtener una tensión constante con la que se pueda contar en todo momento. Para ello se puede poner un circuito _step-down_ que nos dé una tensión de 15v, a partir de los 17-21v del panel. Tiene que ser suficiente para proporcionar la corriente para los motores (5-6A).
+
+## Motores
+El barco tendrá uno o dos motores, dependiendo de las características del casco (monocasco o catamarán).
+Los motores deberían consumir prácticamente toda la potencia que dé el panel. Por lo tanto, sus características deben ser 15v 5A (si es un único motor) o 15v 2.8A (si son dos motores).
+
+Los motores preferidos son los bushless debido a:
+* son los de más rendimiento
+* al no tener escobillas, se pueden sumergir. Tienen la limitación de que los drivers (ESC) suelen ser unidireccionales, por lo que la maniobrabilidad del barco estará limitada.
+
+La opción de motores DC es más barata, pero presenta otras dificultades: 
+* no se pueden sumergir, lo que complica el diseño. Puede haber dos soluciones:
+  * hacer un compartimento estanco para el motor, con retén en el eje de la hélice. En este caso puede entrar algo de agua, y hay que prever la forma de sacarla
+  * colocar el motor en una posición elevada, por encima del nivel del agua. Esto se suele hacer con un ele de hélice bastante largo situado en diagonal, lo que reduce la eficiencia de la hélice al no empujar exactamente en el sentido del movimiento. Se puede mejorar poniendo un eje dividido en dos secciones unidas por un cardan, con la parte final horizontal.
