@@ -11,7 +11,16 @@ Toda la enegía (excepto un pack de 4 pilas para la parte de control) debe salir
 # Diseño
 
 ## Electrónica
-La idea es obtener una tensión constante con la que se pueda contar en todo momento. Para ello se puede poner un circuito _step-down_ que nos dé una tensión de 15v, a partir de los 17-21v del panel. Tiene que ser suficiente para proporcionar la corriente para los motores (5-6A).
+### Alimentación
+La alimentación la proporcionan el panel y el pack de pilas, que se utiliza para alimentar la parte de control.
+
+Con el panel, la idea es obtener una tensión constante con la que se pueda contar en todo momento. Para ello se puede poner un circuito _step-down_ que nos dé una tensión de 15v, a partir de los 17-21v del panel. Tiene que ser suficiente para proporcionar la corriente para los motores (5-6A).
+
+### Control
+El control se realiza con el receptor del radiocontrol. Si es necesario realizar funciones autónomas (control de estabilidad, orientación del panel, etc.) habría que poner un microcontrolador embarcado.
+
+### Drivers
+Se necesitan los drivers de los motores, alimentados con la energía del panel.
 
 ## Motores
 El barco tendrá uno o dos motores, dependiendo de las características del casco (monocasco o catamarán).
