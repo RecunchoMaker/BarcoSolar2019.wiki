@@ -5,3 +5,4 @@ Competición organizada por la empresa [Marine Instruments](http://www.marineins
 La información de la competición puede encontrarse en la web [Regata Solar](http://www.regatasolar.org/), donde se incluye información de anteriores ediciones y las [bases de la convocatoria del 2019](http://www.regatasolar.org/wp-content/uploads/2018/12/Bases-Regata-Solar-2019-Embarcaciones-Actualizadas-2.pdf).
 
 1. [Enlaces de Interés](https://github.com/RecunchoMaker/BarcoSolar2019/wiki/Enlaces-de-inter%C3%A9s)
+2. [Ideas de diseño](https://github.com/RecunchoMaker/BarcoSolar2019/wiki/Ideas)
