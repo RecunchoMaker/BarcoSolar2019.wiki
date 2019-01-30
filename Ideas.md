@@ -38,3 +38,10 @@ Las desventajas son:
 * no se pueden sumergir, lo que complica el diseño. Puede haber dos soluciones:
   * hacer un compartimento estanco para el motor, con retén en el eje de la hélice. En este caso puede entrar algo de agua, y hay que prever la forma de sacarla
   * colocar el motor en una posición elevada, por encima del nivel del agua. Esto se suele hacer con un ele de hélice bastante largo situado en diagonal, lo que reduce la eficiencia de la hélice al no empujar exactamente en el sentido del movimiento. Se puede mejorar poniendo un eje dividido en dos secciones unidas por un cardan, con la parte final horizontal.
+
+# CASCO
+Este es uno de los aspectos fundamentales del diseño. Las posibilidades son muchas:
+* Monocasco: la más sencilla e inmediata. El típico barquito.
+* Multicasco:
+  * catamarán: dos patines a los lados. Menos resistencia al agua y mayor estabilidad que el monocasco
+  * trimarán: un casco central que contiene casi todo el peso y un patín a cada lado para darle más estabilidad.
